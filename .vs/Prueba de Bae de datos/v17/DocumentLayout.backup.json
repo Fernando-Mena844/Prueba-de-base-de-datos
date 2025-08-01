@@ -1,0 +1,138 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ferme\\OneDrive\\Documentos\\Colegio\\Prueba de Bae de datos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{42200E8F-425F-46E5-92B6-08C328B16009}|Vista\\Vista.csproj|C:\\Users\\ferme\\OneDrive\\Documentos\\Colegio\\Prueba de Bae de datos\\vista\\formularios\\frmcuenta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42200E8F-425F-46E5-92B6-08C328B16009}|Vista\\Vista.csproj|solutionrelative:vista\\formularios\\frmcuenta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42200E8F-425F-46E5-92B6-08C328B16009}|Vista\\Vista.csproj|C:\\Users\\ferme\\OneDrive\\Documentos\\Colegio\\Prueba de Bae de datos\\vista\\formularios\\frmclientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42200E8F-425F-46E5-92B6-08C328B16009}|Vista\\Vista.csproj|solutionrelative:vista\\formularios\\frmclientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42200E8F-425F-46E5-92B6-08C328B16009}|Vista\\Vista.csproj|C:\\Users\\ferme\\OneDrive\\Documentos\\Colegio\\Prueba de Bae de datos\\vista\\formularios\\frmcuenta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{42200E8F-425F-46E5-92B6-08C328B16009}|Vista\\Vista.csproj|solutionrelative:vista\\formularios\\frmcuenta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42200E8F-425F-46E5-92B6-08C328B16009}|Vista\\Vista.csproj|c:\\users\\ferme\\onedrive\\documentos\\colegio\\prueba de bae de datos\\vista\\formularios\\frmtransaccion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42200E8F-425F-46E5-92B6-08C328B16009}|Vista\\Vista.csproj|solutionrelative:vista\\formularios\\frmtransaccion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CE45F0C-BB4A-4FB5-B9F9-37CB55BB8E21}|Modelos\\Modelos.csproj|C:\\Users\\ferme\\OneDrive\\Documentos\\Colegio\\Prueba de Bae de datos\\modelos\\transaccion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CE45F0C-BB4A-4FB5-B9F9-37CB55BB8E21}|Modelos\\Modelos.csproj|solutionrelative:modelos\\transaccion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42200E8F-425F-46E5-92B6-08C328B16009}|Vista\\Vista.csproj|C:\\Users\\ferme\\OneDrive\\Documentos\\Colegio\\Prueba de Bae de datos\\vista\\formularios\\frmtransaccion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{42200E8F-425F-46E5-92B6-08C328B16009}|Vista\\Vista.csproj|solutionrelative:vista\\formularios\\frmtransaccion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CE45F0C-BB4A-4FB5-B9F9-37CB55BB8E21}|Modelos\\Modelos.csproj|C:\\Users\\ferme\\OneDrive\\Documentos\\Colegio\\Prueba de Bae de datos\\modelos\\cuenta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CE45F0C-BB4A-4FB5-B9F9-37CB55BB8E21}|Modelos\\Modelos.csproj|solutionrelative:modelos\\cuenta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Transaccion.cs",
+              "DocumentMoniker": "C:\\Users\\ferme\\OneDrive\\Documentos\\Colegio\\Prueba de Bae de datos\\Modelos\\Transaccion.cs",
+              "RelativeDocumentMoniker": "Modelos\\Transaccion.cs",
+              "ToolTip": "C:\\Users\\ferme\\OneDrive\\Documentos\\Colegio\\Prueba de Bae de datos\\Modelos\\Transaccion.cs",
+              "RelativeToolTip": "Modelos\\Transaccion.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAA3wC4AAABPAQAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T23:51:44.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmTransaccion.cs",
+              "DocumentMoniker": "C:\\Users\\ferme\\OneDrive\\Documentos\\Colegio\\Prueba de Bae de datos\\Vista\\Formularios\\frmTransaccion.cs",
+              "RelativeDocumentMoniker": "Vista\\Formularios\\frmTransaccion.cs",
+              "ToolTip": "C:\\Users\\ferme\\OneDrive\\Documentos\\Colegio\\Prueba de Bae de datos\\Vista\\Formularios\\frmTransaccion.cs",
+              "RelativeToolTip": "Vista\\Formularios\\frmTransaccion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T23:51:13.902Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frmTransaccion.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\ferme\\OneDrive\\Documentos\\Colegio\\Prueba de Bae de datos\\Vista\\Formularios\\frmTransaccion.cs",
+              "RelativeDocumentMoniker": "Vista\\Formularios\\frmTransaccion.cs",
+              "ToolTip": "C:\\Users\\ferme\\OneDrive\\Documentos\\Colegio\\Prueba de Bae de datos\\Vista\\Formularios\\frmTransaccion.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Vista\\Formularios\\frmTransaccion.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T23:51:06.839Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Cuenta.cs",
+              "DocumentMoniker": "C:\\Users\\ferme\\OneDrive\\Documentos\\Colegio\\Prueba de Bae de datos\\Modelos\\Cuenta.cs",
+              "RelativeDocumentMoniker": "Modelos\\Cuenta.cs",
+              "ToolTip": "C:\\Users\\ferme\\OneDrive\\Documentos\\Colegio\\Prueba de Bae de datos\\Modelos\\Cuenta.cs",
+              "RelativeToolTip": "Modelos\\Cuenta.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAADIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T23:36:26.653Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmClientes.cs",
+              "DocumentMoniker": "C:\\Users\\ferme\\OneDrive\\Documentos\\Colegio\\Prueba de Bae de datos\\Vista\\Formularios\\frmClientes.cs",
+              "RelativeDocumentMoniker": "Vista\\Formularios\\frmClientes.cs",
+              "ToolTip": "C:\\Users\\ferme\\OneDrive\\Documentos\\Colegio\\Prueba de Bae de datos\\Vista\\Formularios\\frmClientes.cs",
+              "RelativeToolTip": "Vista\\Formularios\\frmClientes.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T23:36:16.588Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmCuenta.cs",
+              "DocumentMoniker": "C:\\Users\\ferme\\OneDrive\\Documentos\\Colegio\\Prueba de Bae de datos\\Vista\\Formularios\\frmCuenta.cs",
+              "RelativeDocumentMoniker": "Vista\\Formularios\\frmCuenta.cs",
+              "ToolTip": "C:\\Users\\ferme\\OneDrive\\Documentos\\Colegio\\Prueba de Bae de datos\\Vista\\Formularios\\frmCuenta.cs",
+              "RelativeToolTip": "Vista\\Formularios\\frmCuenta.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABcAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T23:36:03.9Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmCuenta.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\ferme\\OneDrive\\Documentos\\Colegio\\Prueba de Bae de datos\\Vista\\Formularios\\frmCuenta.cs",
+              "RelativeDocumentMoniker": "Vista\\Formularios\\frmCuenta.cs",
+              "ToolTip": "C:\\Users\\ferme\\OneDrive\\Documentos\\Colegio\\Prueba de Bae de datos\\Vista\\Formularios\\frmCuenta.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Vista\\Formularios\\frmCuenta.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T23:35:59.93Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

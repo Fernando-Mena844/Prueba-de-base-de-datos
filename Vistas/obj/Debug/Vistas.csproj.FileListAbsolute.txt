@@ -1,0 +1,9 @@
+C:\Users\ferme\OneDrive\Documentos\Colegio\Prueba de Bae de datos\Vistas\bin\Debug\Vistas.dll
+C:\Users\ferme\OneDrive\Documentos\Colegio\Prueba de Bae de datos\Vistas\bin\Debug\Vistas.pdb
+C:\Users\ferme\OneDrive\Documentos\Colegio\Prueba de Bae de datos\Vistas\obj\Debug\Vistas.csproj.AssemblyReference.cache
+C:\Users\ferme\OneDrive\Documentos\Colegio\Prueba de Bae de datos\Vistas\obj\Debug\Vistas.frmClientes.resources
+C:\Users\ferme\OneDrive\Documentos\Colegio\Prueba de Bae de datos\Vistas\obj\Debug\Vistas.frmDashboardPrincipal.resources
+C:\Users\ferme\OneDrive\Documentos\Colegio\Prueba de Bae de datos\Vistas\obj\Debug\Vistas.csproj.GenerateResource.cache
+C:\Users\ferme\OneDrive\Documentos\Colegio\Prueba de Bae de datos\Vistas\obj\Debug\Vistas.csproj.CoreCompileInputs.cache
+C:\Users\ferme\OneDrive\Documentos\Colegio\Prueba de Bae de datos\Vistas\obj\Debug\Vistas.dll
+C:\Users\ferme\OneDrive\Documentos\Colegio\Prueba de Bae de datos\Vistas\obj\Debug\Vistas.pdb

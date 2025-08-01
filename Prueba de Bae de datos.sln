@@ -1,0 +1,39 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Modelos", "Modelos", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Modelos", "Modelos\Modelos.csproj", "{9CE45F0C-BB4A-4FB5-B9F9-37CB55BB8E21}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Vista", "Vista", "{6DD5A85B-89D2-44B4-A647-19662A51FC6D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Vista", "Vista\Vista.csproj", "{42200E8F-425F-46E5-92B6-08C328B16009}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9CE45F0C-BB4A-4FB5-B9F9-37CB55BB8E21}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9CE45F0C-BB4A-4FB5-B9F9-37CB55BB8E21}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9CE45F0C-BB4A-4FB5-B9F9-37CB55BB8E21}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9CE45F0C-BB4A-4FB5-B9F9-37CB55BB8E21}.Release|Any CPU.Build.0 = Release|Any CPU
+		{42200E8F-425F-46E5-92B6-08C328B16009}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{42200E8F-425F-46E5-92B6-08C328B16009}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{42200E8F-425F-46E5-92B6-08C328B16009}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{42200E8F-425F-46E5-92B6-08C328B16009}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{9CE45F0C-BB4A-4FB5-B9F9-37CB55BB8E21} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{42200E8F-425F-46E5-92B6-08C328B16009} = {6DD5A85B-89D2-44B4-A647-19662A51FC6D}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D931E3EA-F382-4B1A-82D9-9868B819C69D}
+	EndGlobalSection
+EndGlobal
